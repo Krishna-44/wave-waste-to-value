@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local environment. The committed key is a publishable
+# client key, but nothing secret should land here.
+.env
+.env.*
+!.env.example
